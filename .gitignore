@@ -1,0 +1,30 @@
+# Secrets et variables d'environnement
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dépendances
+node_modules/
+venv/
+.venv/
+__pycache__/
+
+# Fichiers de compilation
+dist/
+build/
+.next/
+out/
+
+# Journaux
+*.log
+npm-debug.log*
+
+# Éditeurs
+.vscode/
+.idea/
+
+# Système
+.DS_Store
+Thumbs.db
